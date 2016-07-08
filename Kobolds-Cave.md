@@ -20,9 +20,9 @@ Survival in Kobolds cave.
 + achievements
 + koboldopedia
 + cave ecosystem
-+ hero classes
-+ expirence and leveling
 + monsters
++ hero classes
++ experience system and skill system
 + combat system
 + items/containers/stacking
 + magic

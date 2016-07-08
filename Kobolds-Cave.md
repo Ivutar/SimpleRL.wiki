@@ -4,6 +4,29 @@
 
 Survival in Kobolds cave.
 
+### Ecosystem
+
+| **Food pyramid** |
+|:---------:|
+| Spiders |
+| Bugs, Slugs |
+| Mushrooms, Fungus |
+
+**Vegetation:**  
+_Mushrooms_ - Spores boom  
+_Fungus_ - Expansion  
+  
+**Animals:**  
+_Bugs_ - Larvas  
+_Spiders_  - Eggs  
+_Slugs_  -  Binary fission  
+  
+...  
+  
+### Kobolds life
+  
+...  
+  
 ## Development
 
 **done:**  
@@ -13,6 +36,7 @@ Survival in Kobolds cave.
   
 **todo:**  
 + settings
++ mushrooms, fungus
 + time system
 + game save/load
 + setup control (save/load)

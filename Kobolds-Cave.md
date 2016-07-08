@@ -13,11 +13,12 @@ Survival in Kobolds cave.
   
 **todo:**  
 + settings
++ time system
++ game save/load
 + setup control (save/load)
 + highscores
 + achievements
 + koboldopedia
-+ game save/load
 + cave ecosystem
 + hero classes
 + expirence and leveling

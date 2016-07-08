@@ -24,4 +24,5 @@ Survival in Kobolds cave.
 + expirence and leveling
 + monsters
 + combat system
-+ items/containers
++ items/containers/stacking
++ magic

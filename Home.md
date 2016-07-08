@@ -1,5 +1,5 @@
 Welcome to the SimpleRL wiki!
 
-+ [API]
-+ [EXAMPLES]
-+ [TODO]
++ [[API|]]
++ [[EXAMPLES|]]
++ [[TODO|]]

@@ -26,3 +26,5 @@ Survival in Kobolds cave.
 + combat system
 + items/containers/stacking
 + magic
++ localization
++ using sqlite as data storage

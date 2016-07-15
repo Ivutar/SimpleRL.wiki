@@ -33,11 +33,12 @@ _Slugs_  -  Binary fission
 + cave generation
 + screen system
 + field of view
++ settings
++ time system
++ fungus
   
 **todo:**  
-+ settings
-+ mushrooms, fungus
-+ time system
++ mushrooms
 + game save/load
 + setup control (save/load)
 + highscores
